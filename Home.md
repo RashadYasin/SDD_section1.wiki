@@ -1,3 +1,11 @@
+# Table of Content
+1. [Introduction](#Heading-1)
+2. [Goals](#Heading-2)
+3. [Results](#Heading-3)
+4. [Image](#Heading-4)
+5. [Email Me](#Heading-5)
+6. [Table](#Table)
+
 # Heading 1
 * option 1
 * option 2
@@ -20,8 +28,14 @@ Email me: [202110080@students.asu.edu.jo](mailto:202110080@students.asu.edu.jo)
 ### Table
 |col1|col2|col3|
 ---|---|---
-
-
 |text1|text2|text3|
+|sample1|sample2|sample3|
+
+### Video
+<div align="center"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
 
 Welcome to the SDD_section1 wiki!
